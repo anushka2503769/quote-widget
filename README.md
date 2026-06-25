@@ -1,4 +1,4 @@
-# Renaissance Aesthetic Quote Widget for Notion
+# Aesthetic Quote Widget for Notion
 
 A elegant, lightweight, responsive quote widget designed specifically for dark-themed, earthy Notion workspaces. This widget displays a curated selection of 50 inspirational, radical, and poetic quotes from intersectional feminist writers, left-wing revolutionaries, and queer historical icons, stylized with a classical Renaissance-inspired design.
 
@@ -6,7 +6,7 @@ A elegant, lightweight, responsive quote widget designed specifically for dark-t
 
 ## Features
 * **50 Curated Quotes**: Tailored for left-wing, feminist, queer perspectives featuring icons like Sappho, Angela Davis, Audre Lorde, bell hooks, and Mary Shelley.
-* **Renaissance Aesthetic**: Beautiful typography combining an ornate display font (`Cinzel`) with a timeless script-italic font (`Playfair Display`).
+* **Aesthetic**: Beautiful typography combining an ornate display font (`Cinzel`) with a timeless script-italic font (`Playfair Display`).
 * **Earthy Dark Palette**: Blends warm charcoals, muted golds, and terracotta brick tones flawlessly into Notion's dark mode UI canvas.
 * **Zero Fades or Blurs**: Automatically handles browser iframe rendering to block white background flickers.
 * **Randomized Generation**: Loads a completely unique thought-provoking quote every single time you open or refresh your workspace page.
@@ -77,5 +77,5 @@ Open `script.js` and scroll into the main `quotesCollection` object array list. 
 
 ---
 
-## ⚖️ License
+## License
 Feel free to remix, adjust, and distribute this layout setup however you prefer for your personal aesthetic workspace setups!
